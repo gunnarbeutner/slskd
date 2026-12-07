@@ -21,7 +21,7 @@ ARG VERSION=0.0.1.65534-local
 
 WORKDIR /slskd
 
-COPY LICENSE .
+COPY LICENSE NOTICE ./
 COPY bin bin/.
 COPY config config/.
 COPY src/slskd src/slskd/.
